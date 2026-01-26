@@ -12,7 +12,9 @@
 .scroll-animate {
   opacity: 0;
   transform: translateY(30px);
-  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+  transition:
+    opacity 0.6s ease-out,
+    transform 0.6s ease-out;
 }
 
 .scroll-animate.is-visible {
@@ -52,7 +54,9 @@ body {
   color: #e0e0e0;
   margin: 0;
   padding-bottom: 80px;
-  transition: background-color 0.4s ease, color 0.4s ease;
+  transition:
+    background-color 0.4s ease,
+    color 0.4s ease;
 }
 
 body.light-mode {
@@ -67,7 +71,9 @@ body.light-mode {
   align-items: center;
   background: linear-gradient(145deg, #1a2a6c 0%, #4a0e6e 100%);
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-  transition: background 0.4s ease, box-shadow 0.4s ease;
+  transition:
+    background 0.4s ease,
+    box-shadow 0.4s ease;
 }
 
 body.light-mode #intro {
@@ -170,7 +176,9 @@ body.light-mode .card {
   color: white;
   font-size: 1.3rem;
   text-decoration: none;
-  transition: color 0.3s ease, padding 0.3s ease;
+  transition:
+    color 0.3s ease,
+    padding 0.3s ease;
   padding: 6px;
   display: flex;
   align-items: center;
@@ -369,4 +377,8 @@ body.light-mode .bottom-nav .divider {
     height: 20px;
     margin: 0 5px;
   }
+}
+.progress-bar {
+  width: 0%;
+  transition: width 1.2s ease-in-out;
 }
