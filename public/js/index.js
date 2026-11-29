@@ -7,7 +7,7 @@ function initTypingAnimation() {
   const typingTextElement = document.getElementById("typing-text");
   if (!typingTextElement) return;
 
-  const staticPart = "A 17 year old who likes to ";
+  const staticPart = "an 18 year old who likes to ";
   const phrases = ["Program", "Do Maths"];
   let phraseIndex = 0;
   let charIndex = 0;
